@@ -1,0 +1,82 @@
+[
+  {
+    "station_id": "civil-court",
+    "station_name": "Civil Court",
+    "station_name_mr": "सिव्हिल कोर्ट / जिल्हा न्यायालय",
+    "line_name": "Purple Line & Aqua Line (Interchange)",
+    "latitude": 18.52689,
+    "longitude": 73.85802,
+    "source_url": "https://en.wikipedia.org/wiki/Civil_Court_metro_station",
+    "coordinate_verification_status": "verified_wikipedia_wikidata"
+  },
+  {
+    "station_id": "shivaji-nagar",
+    "station_name": "Shivaji Nagar",
+    "station_name_mr": "शिवाजीनगर",
+    "line_name": "Purple Line",
+    "latitude": 18.53269,
+    "longitude": 73.84955,
+    "source_url": "https://en.wikipedia.org/wiki/Shivaji_Nagar_metro_station",
+    "coordinate_verification_status": "verified_wikipedia_wikidata"
+  },
+  {
+    "station_id": "deccan-gymkhana",
+    "station_name": "Deccan Gymkhana",
+    "station_name_mr": "डेक्कन जिमखाना",
+    "line_name": "Aqua Line",
+    "latitude": 18.51631,
+    "longitude": 73.84447,
+    "source_url": "https://en.wikipedia.org/wiki/Deccan_Gymkhana_metro_station",
+    "coordinate_verification_status": "verified_wikipedia_wikidata"
+  },
+  {
+    "station_id": "garware-college",
+    "station_name": "Garware College",
+    "station_name_mr": "गरवारे महाविद्यालय",
+    "line_name": "Aqua Line",
+    "latitude": 18.51204,
+    "longitude": 73.83799,
+    "source_url": "https://en.wikipedia.org/wiki/Garware_College_metro_station",
+    "coordinate_verification_status": "verified_wikipedia_wikidata"
+  },
+  {
+    "station_id": "vanaz",
+    "station_name": "Vanaz",
+    "station_name_mr": "वनाज",
+    "line_name": "Aqua Line",
+    "latitude": 18.5071,
+    "longitude": 73.80527,
+    "source_url": "https://en.wikipedia.org/wiki/Vanaz_metro_station",
+    "coordinate_verification_status": "verified_wikipedia_wikidata"
+  },
+  {
+    "station_id": "swargate",
+    "station_name": "Swargate",
+    "station_name_mr": "स्वारगेट",
+    "line_name": "Purple Line",
+    "latitude": 18.50095,
+    "longitude": 73.85696,
+    "source_url": "https://en.wikipedia.org/wiki/Swargate_metro_station",
+    "coordinate_verification_status": "verified_wikipedia_wikidata"
+  },
+  {
+    "station_id": "pune-railway-station",
+    "station_name": "Pune Railway Station",
+    "station_name_mr": "पुणे रेल्वे स्टेशन",
+    "line_name": "Aqua Line",
+    "latitude": 18.52967,
+    "longitude": 73.87258,
+    "source_url": "https://en.wikipedia.org/wiki/Pune_Railway_Station_metro_station",
+    "coordinate_verification_status": "verified_wikipedia_wikidata"
+  },
+  {
+    "station_id": "ruby-hall-clinic",
+    "station_name": "Ruby Hall Clinic",
+    "station_name_mr": "रुबी हॉल क्लिनिक",
+    "line_name": "Aqua Line",
+    "latitude": 18.5327,
+    "longitude": 73.87784,
+    "source_url": "https://en.wikipedia.org/wiki/Ruby_Hall_Clinic_metro_station",
+    "coordinate_verification_status": "verified_wikipedia_wikidata"
+  }
+]

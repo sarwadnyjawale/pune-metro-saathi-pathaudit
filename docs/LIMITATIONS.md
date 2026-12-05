@@ -1,0 +1,8 @@
+# Prototype Limitations & Honest Claims — PathAudit Pune
+
+1. **Hackathon Prototype Without Accounts or Moderation**: This MVP has no user accounts, login, moderation queue, or user self-service deletion. Published non-identifying reports remain visible on the public map/API until the project owner clears event/test records after judging.
+2. **Storage Mode**: By default in the AI Studio Starter Tier environment, server-side Firestore IAM is unavailable so the backend uses the clearly disclosed in-memory fallback (`storage_mode: "memory"`). In-memory records reset when the instance restarts, scales, or redeploys. Cloud Firestore can be enabled when `FIRESTORE_ENABLED=true` and server IAM permissions are configured.
+3. **Approximate Locations Only**: Exact GPS or map-pin coordinates are used transiently for nearest-station calculation and rounded server-side to 3 decimal places (~100 m grid in Pune) before persistence. Station-only selections use station-area centroids.
+4. **No Official Submission or Certified Audits**: Complaint drafts stay in browser memory only, are prominently marked `CIVIC COMPLAINT DRAFT — NOT SUBMITTED`, and are not automatically sent to PMC, Traffic Police, Maha Metro, or PMRDA. Observations are marked `User-confirmed — not independently verified`.
+5. **Jurisdiction Requires Manual Verification**: Proximity to a Pune Metro station does not establish footpath or road ownership. Authority responsibility defaults to `requires_manual_verification`.
+6. **Best-Effort Rate Limiting**: Process-local per-IP rate limiting protects each Cloud Run instance independently rather than acting as a global distributed limiter across multiple instances.

@@ -1,0 +1,6 @@
+{
+  "name": "Pune Metro Saathi — PathAudit",
+  "description": "AI-assisted last-mile pedestrian infrastructure observation and bilingual civic complaint draft platform around Pune Metro stations.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

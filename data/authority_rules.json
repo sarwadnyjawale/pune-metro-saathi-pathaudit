@@ -1,0 +1,7 @@
+{
+  "note": "Deterministic jurisdiction verification rules. Where exact asset/road ownership is not established by verified open boundary data, reports default to requires_manual_verification and complaints address Concerned civic authority.",
+  "default_status": "requires_manual_verification",
+  "default_addressee_en": "Concerned civic authority",
+  "default_addressee_mr": "संबंधित नागरी प्राधिकरण",
+  "rules": []
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "report_id": "demo-civil-court-footpath-01",
+    "schema_version": "1.2",
+    "created_at": "2026-06-04T09:30:00.000Z",
+    "source_type": "demo",
+    "is_demo": true,
+    "issue_category": "damaged_footpath",
+    "suggested_priority": "high",
+    "user_confirmed_priority": "high",
+    "visibly_observed": [
+      "DEMO SAMPLE: Uneven and displaced concrete paving blocks along a pedestrian walkway surface.",
+      "DEMO SAMPLE: Exposed gap between footpath tiles creating an irregular walking surface."
+    ],
+    "reasonably_inferred": [
+      "DEMO SAMPLE: Uneven surface may create a tripping hazard during peak commuter footfall."
+    ],
+    "uncertain_or_needs_verification": [
+      "DEMO SAMPLE: Exact footpath width, ownership boundary, and repair status require on-site verification."
+    ],
+    "accessibility_impacts": {
+      "pedestrians": "likely",
+      "wheelchair_users": "likely",
+      "senior_citizens": "likely",
+      "visually_impaired_users": "likely"
+    },
+    "issue_nature": "structural",
+    "recommended_follow_up": "DEMO SAMPLE: On-site inspection near the station approach to check paving stability and accessible passage.",
+    "station_id": "civil-court",
+    "station_name": "Civil Court",
+    "public_location": {
+      "lat": 18.527,
+      "lng": 73.858
+    },
+    "location_source": "station_approximate",
+    "location_precision": "station_area",
+    "publication_consent_at": null,
+    "verification_status": "demo",
+    "image_retention": "session_only",
+    "responsible_authority_candidate": "requires_manual_verification"
+  },
+  {
+    "report_id": "demo-deccan-ramp-02",
+    "schema_version": "1.2",
+    "created_at": "2026-06-04T10:15:00.000Z",
+    "source_type": "demo",
+    "is_demo": true,
+    "issue_category": "blocked_accessibility_ramp",
+    "suggested_priority": "high",
+    "user_confirmed_priority": "high",
+    "visibly_observed": [
+      "DEMO SAMPLE: Parked two-wheeler positioned directly across the base of a sloped curb access ramp.",
+      "DEMO SAMPLE: Clear ramp entry path appears narrowed by roadside obstruction."
+    ],
+    "reasonably_inferred": [
+      "DEMO SAMPLE: Ramp passage may be temporarily obstructed for wheelchair and mobility-aid users."
+    ],
+    "uncertain_or_needs_verification": [
+      "DEMO SAMPLE: Duration of obstruction and whether enforcement applies require on-site check."
+    ],
+    "accessibility_impacts": {
+      "pedestrians": "possible",
+      "wheelchair_users": "likely",
+      "senior_citizens": "likely",
+      "visually_impaired_users": "possible"
+    },
+    "issue_nature": "temporary",
+    "recommended_follow_up": "DEMO SAMPLE: Field check of curb ramp clearance and signage near the Deccan Gymkhana station approach.",
+    "station_id": "deccan-gymkhana",
+    "station_name": "Deccan Gymkhana",
+    "public_location": {
+      "lat": 18.516,
+      "lng": 73.844
+    },
+    "location_source": "station_approximate",
+    "location_precision": "station_area",
+    "publication_consent_at": null,
+    "verification_status": "demo",
+    "image_retention": "session_only",
+    "responsible_authority_candidate": "requires_manual_verification"
+  },
+  {
+    "report_id": "demo-shivaji-nagar-debris-03",
+    "schema_version": "1.2",
+    "created_at": "2026-06-04T11:00:00.000Z",
+    "source_type": "demo",
+    "is_demo": true,
+    "issue_category": "construction_obstruction",
+    "suggested_priority": "moderate",
+    "user_confirmed_priority": "moderate",
+    "visibly_observed": [
+      "DEMO SAMPLE: Loose construction aggregate and barricading material stacked along pedestrian edge.",
+      "DEMO SAMPLE: Pedestrians may need to step toward the carriageway edge to pass."
+    ],
+    "reasonably_inferred": [
+      "DEMO SAMPLE: Material placement reduces usable pedestrian path width near the station corridor."
+    ],
+    "uncertain_or_needs_verification": [
+      "DEMO SAMPLE: Work permit validity, contractor responsibility, and timeline cannot be determined."
+    ],
+    "accessibility_impacts": {
+      "pedestrians": "likely",
+      "wheelchair_users": "likely",
+      "senior_citizens": "possible",
+      "visually_impaired_users": "likely"
+    },
+    "issue_nature": "temporary",
+    "recommended_follow_up": "DEMO SAMPLE: Verify temporary pedestrian diversion safety and material storage clearance.",
+    "station_id": "shivaji-nagar",
+    "station_name": "Shivaji Nagar",
+    "public_location": {
+      "lat": 18.533,
+      "lng": 73.85
+    },
+    "location_source": "station_approximate",
+    "location_precision": "station_area",
+    "publication_consent_at": null,
+    "verification_status": "demo",
+    "image_retention": "session_only",
+    "responsible_authority_candidate": "requires_manual_verification"
+  }
+]
